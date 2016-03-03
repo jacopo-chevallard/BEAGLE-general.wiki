@@ -1,0 +1,53 @@
+Here are your instructions for:
+
+* [Installing Docker](https://github.com/jacopo-chevallard/BEAGLE-public/wiki/_new#installing-docker)
+
+* [Accessing the BEAGLE-Docker image](https://github.com/jacopo-chevallard/BEAGLE-public/wiki/_new#accessing-the-beagle-docker-image)
+
+* [Running BEAGLE using Docker](https://github.com/jacopo-chevallard/BEAGLE-public/wiki/_new#running-beagle-using-docker)
+
+If you're not sure what Docker is/does then I would refer you to the [website](https://www.docker.com/) but for our purposes, it allows one person to build BEAGLE within any architecture with all of its dependencies and distribute that version for people to run on whatever architecture they choose.  WARNING - this is not a build for running on computer clusters.
+
+For Linux BEAGLE will run as if it were running natively, with no loss of speed.  However, on Mac or Windows you will be running BEAGLE via a virtual machine with some loss of speed.
+
+### Installing Docker
+
+The instructions for installing Docker are very good and you can find them for Mac [here](https://docs.docker.com/mac/), Linux [here](https://docs.docker.com/linux/) and Windows [here](https://docs.docker.com/windows/).
+
+If you are installing on Linux, you will be installing Docker in it's simple form but if you are installing on Mac or Windows you will be installing the Docker-toolbox.
+
+TROUBLESHOOTING - although the Docker-toolbox is meant to include Virtualbox, I had problems running the test image 'hello_world' and fixed it by installing the latest version of Virtualbox from [here](https://www.virtualbox.org/).
+
+### Accessing the BEAGLE-Docker image
+
+We will be using Docker-HUB to distribute the BEAGLE image via a private repository, instructions for access will be distributed via e-mail.
+
+### Running BEAGLE using Docker
+
+You will require a file listing the environment variables (env.list) that need to be set to run BEAGLE, you can download it from this repository.  No changes to paths necessary.
+
+You will be supplied with the files you need for running BEAGLE (stellar/dust/IGM templates, example parameter files etc.).  These will be kept on your host machine and the directory needs to be mounted when running BEAGLE.  The results will also be written to this folder. 
+
+For Mac or Windows this means that you need to share folders (I would suggest the /Users/ folder for Mac) with the virtual machine, using this command:
+
+```
+VBoxManage sharedfolder add default -name home -hostpath /Users
+```
+
+'default' is the name of the virtual machine that is made by Docker when setting it up from the instructions on the website and needs to be changed if you rename this machine or make new virtual machines.
+
+Once this is all set up and you have downloaded the image, set up your template files etc. you can run BEAGLE using the following command issued from a Docker terminal:
+
+```
+docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_workdir --env-file env.list beagleexeimage beagle_mode /BEAGLE_workdir/param_files/file.param
+```
+
+NOTE: 
+
+1. beagle_mode is an integer, 1, 2, or 3 depending on the mode of use - refer to BEAGLE instructions. 
+
+2. /BEAGLE_workdir/param_files/file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_workdir".
+
+3. beagleexeimage is the name of the BEAGLE docker image
+
+
