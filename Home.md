@@ -24,7 +24,11 @@ We will be using Docker-HUB to distribute the BEAGLE image via a private reposit
 
 ### Running BEAGLE using Docker
 
+**Setting BEAGLE environment variables**
+
 You will require a file listing the environment variables (env.list) that need to be set to run BEAGLE, you can download it from this repository.  No changes to paths necessary.
+
+**Giving Docker access to the files required for running BEAGLE**
 
 You will be supplied with the files you need for running BEAGLE (stellar/dust/IGM templates, example parameter files etc.).  These will be kept on your host machine and the directory needs to be mounted when running BEAGLE.  The results will also be written to this folder. 
 
@@ -35,6 +39,8 @@ VBoxManage sharedfolder add default -name home -hostpath /Users
 ```
 
 'default' is the name of the virtual machine that is made by Docker when setting it up from the instructions on the website and needs to be changed if you rename this machine or make new virtual machines.
+
+**Running BEAGLE**
 
 Once this is all set up and you have downloaded the image, set up your template files etc. you can run BEAGLE using the following command issued from a Docker terminal:
 
