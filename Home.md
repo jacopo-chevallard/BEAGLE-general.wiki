@@ -69,7 +69,7 @@ NOTE: if BEAGLE crashes with a SEGFAULT error, the first thing to check is if th
 Once this is all set up and you have downloaded the image, set up your template files etc. you can run BEAGLE using the following command issued from a Docker terminal:
 
 ```
-docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list beagle beagle_mode /BEAGLE_virtual/workdir/params/file.param
+docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list beagle beagle_mode /BEAGLE_virtual_workdir/params/file.param
 ```
 
 NOTE: 
