@@ -31,7 +31,7 @@ docker pull eclake/beagle
 
 You will require a file listing the environment variables (env.list) that need to be set to run BEAGLE, you can download it from this repository.  No changes to paths necessary.
 
-**Giving Docker access to the files required for running BEAGLE**
+**Giving Docker access to the files required for running BEAGLE (Mac and Windows only)**
 
 You will be supplied with the files you need for running BEAGLE (stellar/dust/IGM templates, example parameter files etc.).  These will be kept on your host machine and the directory needs to be mounted when running BEAGLE.  The results will also be written to this folder. 
 
@@ -53,6 +53,16 @@ After sharing your /Users directory with the virtual machine you can start the m
 ```
 docker-machine start default
 ```
+
+**Increasing the memory of your Virtual machine (Mac and Windows only)**
+
+The default machine will be set up with quite a small amount of memory and this will have to be increased to be able to run BEAGLE. You can do this while the machine is powered off from the Virtualbox GUI.
+
+Click on the machine 'default' to highlighted it and choose 'settings' from the top menu.
+
+Choose 'system' and increase the base memory to as high as is highlighted in green.
+
+NOTE: if BEAGLE crashes with a SEGFAULT error, the first thing to check is if the base memory of the virtual machine is high enough.
 
 **Running BEAGLE**
 
