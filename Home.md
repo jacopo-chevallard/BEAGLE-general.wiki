@@ -20,7 +20,10 @@ TROUBLESHOOTING - although the Docker-toolbox is meant to include Virtualbox, I 
 
 ### Accessing the BEAGLE-Docker image
 
-We will be using Docker-HUB to distribute the BEAGLE image via a private repository, instructions for access will be distributed via e-mail.
+We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the command:
+```
+docker pull eclake/beagle
+```
 
 ### Running BEAGLE using Docker
 
@@ -40,20 +43,31 @@ VBoxManage sharedfolder add default -name home -hostpath /Users
 
 'default' is the name of the virtual machine that is made by Docker when setting it up from the instructions on the website and needs to be changed if you rename this machine or make new virtual machines.
 
+To run this command, the docker machine 'default' must be powered off before hand.  The easiest way is via the Virtualbox GUI, but can also be done with the command:
+
+```
+docker-machine stop default
+```
+After sharing your /Users directory with the virtual machine you can start the machine up again with: 
+
+```
+docker-machine start default
+```
+
 **Running BEAGLE**
 
 Once this is all set up and you have downloaded the image, set up your template files etc. you can run BEAGLE using the following command issued from a Docker terminal:
 
 ```
-docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_workdir --env-file env.list beagleexeimage beagle_mode /BEAGLE_workdir/param_files/file.param
+docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list beagle beagle_mode /BEAGLE_virtual/workdir/params/file.param
 ```
 
 NOTE: 
 
 1. beagle_mode is an integer, 1, 2, or 3 depending on the mode of use - refer to BEAGLE instructions. 
 
-2. /BEAGLE_workdir/param_files/file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_workdir".
+2. /BEAGLE_workdir/param_files/file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
 
-3. beagleexeimage is the name of the BEAGLE docker image
+3. beagle is the name of the BEAGLE docker image
 
 
