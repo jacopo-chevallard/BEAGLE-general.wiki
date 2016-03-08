@@ -16,20 +16,32 @@ The instructions for installing Docker are very good and you can find them for M
 
 If you are installing on Linux, you will be installing Docker in it's simple form but if you are installing on Mac or Windows you will be installing the Docker-toolbox.
 
-TROUBLESHOOTING - although the Docker-toolbox is meant to include Virtualbox, I had problems running the test image 'hello_world' and fixed it by installing the latest version of Virtualbox from [here](https://www.virtualbox.org/).
+**For Mac and Windows** Although the Docker-toolbox is meant to include Virtualbox, I would highly recommend installing the newest version [here](https://www.virtualbox.org/) as it will give you access to the VirtualBox GUI (accessible through the Applications folder on mac) that is by far the easiest way for setting the base memory of the virtual machine that you run BEAGLE on.
 
 ### Accessing the BEAGLE-Docker image
 
-We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the command:
+We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the commands:
 ```
+docker login
 docker pull eclake/beagle
 ```
 
 ### Running BEAGLE using Docker
 
-**Setting BEAGLE environment variables**
+For the first two steps are for Mac and Windows only and are concerned with setting up the virtual machine that will run BEAGLE.  Do these two steps before starting up a Docker terminal, or if you've just checked your installation by running the hello_world image, then power off the docker machine now using
+```
+docker-machine stop default
+```
 
-You will require a file listing the environment variables (env.list) that need to be set to run BEAGLE, you can download it from this repository.  No changes to paths necessary.
+**Increasing the memory of your Virtual machine (Mac and Windows only)**
+
+The default machine will be set up with quite a small amount of memory and this will have to be increased to be able to run BEAGLE. You can do this while the machine is powered off from the Virtualbox GUI.
+
+Click on the machine 'default' to highlighted it and choose 'settings' from the top menu.
+
+Choose 'system' and increase the base memory to as high as is highlighted in green.
+
+NOTE: if BEAGLE crashes with a SEGFAULT error, the first thing to check is if the base memory of the virtual machine is high enough.
 
 **Giving Docker access to the files required for running BEAGLE (Mac and Windows only)**
 
@@ -54,30 +66,29 @@ After sharing your /Users directory with the virtual machine you can start the m
 docker-machine start default
 ```
 
-**Increasing the memory of your Virtual machine (Mac and Windows only)**
+**Setting BEAGLE environment variables**
 
-The default machine will be set up with quite a small amount of memory and this will have to be increased to be able to run BEAGLE. You can do this while the machine is powered off from the Virtualbox GUI.
+You will require a file listing the environment variables (env.list) that need to be set to run BEAGLE, you can download it from this repository.  No changes to paths necessary.
 
-Click on the machine 'default' to highlighted it and choose 'settings' from the top menu.
-
-Choose 'system' and increase the base memory to as high as is highlighted in green.
-
-NOTE: if BEAGLE crashes with a SEGFAULT error, the first thing to check is if the base memory of the virtual machine is high enough.
+If you're working on Mac or windows and have powered off the docker machine, power it on now with 
+```
+docker-machine start default
+```
 
 **Running BEAGLE**
 
 Once this is all set up and you have downloaded the image, set up your template files etc. you can run BEAGLE using the following command issued from a Docker terminal:
 
 ```
-docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list beagle beagle_mode /BEAGLE_virtual_workdir/params/file.param
+docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list eclake/beagle beagle_mode /BEAGLE_virtual_workdir/params/name_of_parameter_file.param
 ```
 
-NOTE: 
+where:
 
-1. beagle_mode is an integer, 1, 2, or 3 depending on the mode of use - refer to BEAGLE instructions. 
+* beagle_mode is an integer, 1, 2, or 3 depending on the mode of use - refer to BEAGLE instructions. 
 
-2. /BEAGLE_workdir/param_files/file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
+* /BEAGLE_virtual_workdir/params/name_of_parameter_file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
 
-3. beagle is the name of the BEAGLE docker image
+* eclake/beagle is the name of the BEAGLE docker image
 
 
