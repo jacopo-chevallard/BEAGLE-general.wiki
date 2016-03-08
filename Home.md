@@ -77,7 +77,7 @@ docker-machine start default
 
 **Running BEAGLE**
 
-Once this is all set up and you have downloaded the image, set up your template files etc. you can run BEAGLE using the following command issued from a Docker terminal:
+Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command issued from a Docker terminal (remember to set beagle_mode and the file names and paths to your own values):
 
 ```
 docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list eclake/beagle beagle_mode /BEAGLE_virtual_workdir/params/name_of_parameter_file.param
