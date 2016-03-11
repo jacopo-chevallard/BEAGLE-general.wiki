@@ -13,11 +13,11 @@ For the Docker distribution of BEAGLE, one must compile the relevant programs (f
 ```
 GCC:
 
-gfortran -ffixed-line-length-none -o add_filters trapz1.f add_filters.f
+gfortran -fixed-line-length-none -o add_filters trapz1.f add_filters.f
 
 IFORT:
 
 ifort -fixed -extend-source -o add_filters trapz1.f add_filters.f
 ```
 
-At which point you can run bin_filterbin from within the directory containing your filterfrm.res file.  This will then add the newly added filter profiles to the binary FILTERBIN.RES file and add the label to the filterbin.log file in the filters/ directory.
+At which point you can run add_filters to add the newly added filter profiles to the binary FILTERBIN.RES file and add the label to the filterbin.log file in the filters/ directory.
