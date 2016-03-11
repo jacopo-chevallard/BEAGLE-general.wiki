@@ -1,6 +1,6 @@
 ## Adding filters to FILTERBIN.RES
 
-The procedure for adding filters for use in BEAGLE is similar to that employed in the galaxev code (see documentation [here](http://www.bruzual.org/bc03/doc/bc03.pdf) Section 3.4.
+The procedure for adding filters for use in BEAGLE is similar to that employed in the galaxev code (see documentation [here](http://www.bruzual.org/bc03/doc/bc03.pdf), Section 3.4).
 
 Essentially, one adds the filter profiles to the end of the filterfrm.res with the beginning of the filter profile indicated by a line logging the filter:
 ```
