@@ -13,7 +13,7 @@ For the Docker distribution of BEAGLE, one must compile the ``add_filters`` prog
 ```
 GCC:
 
-gfortran -fixed-line-length-none -o add_filters trapz1.f add_filters.f
+gfortran --fixed-line-length-none -o add_filters trapz1.f add_filters.f
 
 IFORT:
 
