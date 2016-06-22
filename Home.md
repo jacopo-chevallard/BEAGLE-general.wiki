@@ -6,6 +6,8 @@ Here are your instructions for:
 
 * [Running BEAGLE using Docker](#running-beagle-using-docker)
 
+* You can access the BEAGLE manual from this [overleaf link](https://www.overleaf.com/read/wkhmzbcwmkqz)
+
 If you're not sure what Docker is/does then I would refer you to the [website](https://www.docker.com/) but for our purposes, it allows one person to build BEAGLE within any operating system with all of its dependencies and distribute that version for people to run on whatever operating system they choose.  WARNING - this is not a build for running on computer clusters.
 
 For Linux BEAGLE will run as if it were running natively, with no loss of speed.  However, on Mac or Windows you will be running BEAGLE via a virtual machine with some loss of speed.
@@ -90,5 +92,3 @@ where:
 * /BEAGLE_virtual_workdir/params/name_of_parameter_file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
 
 * eclake/beagle is the name of the BEAGLE docker image
-
-
