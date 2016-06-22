@@ -1,10 +1,10 @@
 Here are your instructions for:
 
-* [Installing Docker](https://github.com/jacopo-chevallard/BEAGLE-public/wiki/_new#installing-docker)
+* [Installing Docker](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/_new#installing-docker)
 
-* [Accessing the BEAGLE-Docker image](https://github.com/jacopo-chevallard/BEAGLE-public/wiki/_new#accessing-the-beagle-docker-image)
+* [Accessing the BEAGLE-Docker image](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/_new#accessing-the-beagle-docker-image)
 
-* [Running BEAGLE using Docker](https://github.com/jacopo-chevallard/BEAGLE-public/wiki/_new#running-beagle-using-docker)
+* [Running BEAGLE using Docker](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/_new#running-beagle-using-docker)
 
 If you're not sure what Docker is/does then I would refer you to the [website](https://www.docker.com/) but for our purposes, it allows one person to build BEAGLE within any operating system with all of its dependencies and distribute that version for people to run on whatever operating system they choose.  WARNING - this is not a build for running on computer clusters.
 
