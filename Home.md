@@ -1,6 +1,6 @@
 Here are your instructions for:
 
-* [Installing Docker](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/_new#installing-docker)
+* [Installing Docker](#installing-docker)
 
 * [Accessing the BEAGLE-Docker image](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/_new#accessing-the-beagle-docker-image)
 
