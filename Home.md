@@ -2,7 +2,7 @@ Here are your instructions for:
 
 * [Installing Docker](#installing-docker)
 
-* [Accessing the BEAGLE-Docker image]#accessing-the-beagle-docker-image)
+* [Accessing the BEAGLE-Docker image](#accessing-the-beagle-docker-image)
 
 * [Running BEAGLE using Docker](#running-beagle-using-docker)
 
