@@ -14,11 +14,15 @@ For Linux BEAGLE will run as if it were running natively, with no loss of speed.
 
 ### Installing Docker
 
-The instructions for installing Docker are very good and you can find them for Mac [here](https://docs.docker.com/mac/), Linux [here](https://docs.docker.com/linux/) and Windows [here](https://docs.docker.com/windows/).
+For Mac, versions 10.10 and above, install the Docker platform (in beta) from [here](https://www.docker.com/products/docker#/mac).
 
-If you are installing on Linux, you will be installing Docker in it's simple form but if you are installing on Mac or Windows you will be installing the Docker-toolbox.
+For minimum Windows requirements please check [here](https://www.docker.com/products/docker#/windows)
 
-**For Mac and Windows** Although the Docker-toolbox is meant to include Virtualbox, I would highly recommend installing the newest version [here](https://www.virtualbox.org/) as it will give you access to the VirtualBox GUI (accessible through the Applications folder on mac) that is by far the easiest way for setting the base memory of the virtual machine that you run BEAGLE on.
+Otherwise install Docker toolbox [here](https://www.docker.com/products/docker-toolbox)
+
+The instructions for installing Docker on Linux can be found [here](https://docs.docker.com/linux/).
+
+**For Mac and Windows using Docker-toolbox** Although the Docker-toolbox is meant to include Virtualbox, I would highly recommend installing the newest version [here](https://www.virtualbox.org/) as it will give you access to the VirtualBox GUI (accessible through the Applications folder on mac) that is by far the easiest way for setting the base memory of the virtual machine that you run BEAGLE on.
 
 ### Accessing the BEAGLE-Docker image
 
