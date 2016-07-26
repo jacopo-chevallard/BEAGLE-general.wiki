@@ -31,7 +31,7 @@ We will be using Docker-HUB to distribute the BEAGLE image via a private reposit
 docker login
 docker pull eclake/beagle:0.3.5
 ```
-0.3.5 is current version at time of writing this - please check for later versions through hub.docker.com -> dashboard -> contributed -> eclake/beagle -> Tags
+0.3.5 is current version at time of writing this (26/07/16) - please check for later versions through hub.docker.com -> dashboard -> contributed -> eclake/beagle -> Tags
 
 ### Running BEAGLE using Docker
 
