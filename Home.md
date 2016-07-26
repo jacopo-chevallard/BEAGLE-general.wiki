@@ -29,8 +29,9 @@ The instructions for installing Docker on Linux can be found [here](https://docs
 We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the commands:
 ```
 docker login
-docker pull eclake/beagle
+docker pull eclake/beagle:0.3.5
 ```
+0.3.5 is current version at time of writing this - please check for later versions through hub.docker.com -> dashboard -> contributed -> eclake/beagle -> Tags
 
 ### Running BEAGLE using Docker
 
