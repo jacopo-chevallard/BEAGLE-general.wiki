@@ -102,3 +102,5 @@ where:
 * /BEAGLE_virtual_workdir/params/name_of_parameter_file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
 
 * eclake/beagle is the name of the BEAGLE docker image
+
+** NOTE: When running on linux ** one needs to run Docker with sudo.
