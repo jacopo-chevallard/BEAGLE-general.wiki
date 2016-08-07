@@ -6,6 +6,8 @@ Here are your instructions for:
 
 * [Running BEAGLE using Docker](#running-beagle-using-docker)
 
+* [Adding new filters throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES)
+
 * You can access the BEAGLE manual from this [overleaf link](https://www.overleaf.com/read/wkhmzbcwmkqz)
 
 If you're not sure what Docker is/does then I would refer you to the [website](https://www.docker.com/) but for our purposes, it allows one person to build BEAGLE within any operating system with all of its dependencies and distribute that version for people to run on whatever operating system they choose.  WARNING - this is not a build for running on computer clusters.
