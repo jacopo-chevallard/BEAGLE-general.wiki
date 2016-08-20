@@ -89,7 +89,7 @@ docker-machine start default
 
 You will require a file listing the environment variables (env.list) that need to be set to run BEAGLE, you can download it from this repository.  No changes to paths necessary.
 
-**Running BEAGLE**
+**Running BEAGLE using Docker**
 
 Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command.  If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set beagle_mode and the file names and paths to your own values):
 
