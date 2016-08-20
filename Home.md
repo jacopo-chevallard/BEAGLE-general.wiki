@@ -4,7 +4,7 @@ Here are your instructions for:
 
 * [Accessing the BEAGLE-Docker image](#accessing-the-beagle-docker-image)
 
-* [Running BEAGLE using Docker](#running-beagle-using-docker)
+* [Running BEAGLE](#running-beagle)
 
 * [Adding new filters throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES)
 
@@ -35,7 +35,7 @@ docker pull eclake/beagle:0.3.5
 ```
 0.3.5 is current version at time of writing this (26/07/16) - please check for later versions through hub.docker.com -> dashboard -> contributed -> eclake/beagle -> Tags
 
-### Running BEAGLE using Docker
+### Running BEAGLE
 
 For the first two steps are for Mac and Windows only and are concerned with setting up the virtual machine that will run BEAGLE.  
 
