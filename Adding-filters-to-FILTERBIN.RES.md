@@ -24,7 +24,7 @@ You should then copy the executable in ``filters``, at which point you can run t
 
 ###Important notes
 
-* The (plain ASCII) ``filterfrm.res`` file can contain the definition of up to 500 different filters throughputs (from commit [bfb6d41](https://github.com/jacopo-chevallard/BEAGLE-general/commit/bfb6d41aa30bcba1fc5ef210bddc1726daa976e3) on), and the file can contain, at maximum, 200K lines.
+* The (plain ASCII) ``filterfrm.res`` file can contain the definition of up to 500 different filters throughputs (from commit [bfb6d41](https://github.com/jacopo-chevallard/BEAGLE-general/commit/bfb6d41aa30bcba1fc5ef210bddc1726daa976e3) on, it requires Beagle version > 0.5.6), and the file can contain, at maximum, 200K lines.
 
 * The number of points in the filter transmission functions has a big impact on the computational speed of BEAGLE. In many occasions (e.g. HST filters used in UVUDF) the filter transmission functions show "tails" of hundreds (or thousands) of wavelength bins for which the transmission is practically zero (this is because the transmission functions are given on a fixed lambda scale, independent on the actual filter shape). In these cases, you should trim appropriately the transmission functions when they reach (almost) zero. 
 
