@@ -31,9 +31,11 @@ The instructions for installing Docker on Linux can be found [here](https://docs
 We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the commands:
 ```
 docker login
-docker pull eclake/beagle:0.3.5
+docker pull eclake/beagle:vsn_number**
+
+** please check latest version number to use (see below)
 ```
-0.3.5 is current version at time of writing this (26/07/16) - please check for later versions through hub.docker.com -> dashboard -> contributed -> eclake/beagle -> Tags
+0.5.8 is current version at time of writing this (16/09/16) - please check for later versions through hub.docker.com -> dashboard -> contributed -> eclake/beagle -> Tags
 
 ### Running BEAGLE
 
@@ -94,7 +96,9 @@ You will require a file listing the environment variables (env.list) that need t
 Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command.  If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set beagle_mode and the file names and paths to your own values):
 
 ```
-docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list eclake/beagle beagle_mode /BEAGLE_virtual_workdir/params/name_of_parameter_file.param
+docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list eclake/beagle:vsn_number** beagle_mode /BEAGLE_virtual_workdir/params/name_of_parameter_file.param
+
+** for the version number see the comment above in section "Accessing the BEAGLE-Docker image"
 ```
 
 where:
