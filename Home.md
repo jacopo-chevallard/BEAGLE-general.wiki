@@ -31,11 +31,11 @@ The instructions for installing Docker on Linux can be found [here](https://docs
 We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the commands:
 ```
 docker login
-docker pull eclake/beagle:vsn_number**
+docker pull beagletool/beagle:vsn_number**
 
 ** please check latest version number to use (see below)
 ```
-0.5.8 is current version at time of writing this (16/09/16) - please check for later versions through hub.docker.com -> dashboard -> contributed -> eclake/beagle -> Tags
+0.7.2 is current version at time of writing this (14/10/16) - please check for later versions through hub.docker.com -> dashboard -> contributed -> beagletool/beagle -> Tags
 
 ### Running BEAGLE
 
@@ -93,20 +93,20 @@ You will require a file listing the environment variables (env.list) that need t
 
 **Running BEAGLE using Docker**
 
-Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command.  If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set beagle_mode and the file names and paths to your own values):
+Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
 
 ```
-docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list eclake/beagle:vsn_number** beagle_mode /BEAGLE_virtual_workdir/params/name_of_parameter_file.param
+docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list beagletool/beagle:vsn_number** --parameter-file /BEAGLE_virtual_workdir/params/<my parameter file> <beagle mode>
 
 ** for the version number see the comment above in section "Accessing the BEAGLE-Docker image"
 ```
 
 where:
 
-* beagle_mode is an integer, 1, 2, or 3 depending on the mode of use - refer to BEAGLE instructions. 
+* ``<beagle_mode>`` is either ``--fit`` or ``--mock`` depending on the mode of use - refer to BEAGLE instructions. 
 
-* /BEAGLE_virtual_workdir/params/name_of_parameter_file.param is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
+* ``/BEAGLE_virtual_workdir/params/<my parameter file>`` is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
 
-* eclake/beagle is the name of the BEAGLE docker image
+* ``beagletool/beagle`` is the name of the BEAGLE docker image
 
 ** NOTE: When running on linux ** one needs to run Docker with sudo.
