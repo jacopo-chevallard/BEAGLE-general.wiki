@@ -14,7 +14,9 @@ Here are your instructions for:
 
 * [Adding new filters throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES)
 
-* You can access the BEAGLE manual from this [overleaf link](https://www.overleaf.com/read/wkhmzbcwmkqz)
+**You can access the BEAGLE manual from this [Overleaf link](https://www.overleaf.com/read/wkhmzbcwmkqz)**
+
+**Take a look at the shell and Python scripts in ``BEAGLE-general/scripts``**, you can use them to convert ASCII catalogues into FITS catalogues, create a new FITS catalogue from a subsample of objects of an existing catalogue, transferring Beeagle results files among machines through rsync, etc...
 
 If you're not sure what Docker is/does then I would refer you to the [website](https://www.docker.com/) but for our purposes, it allows one person to build BEAGLE within any operating system with all of its dependencies and distribute that version for people to run on whatever operating system they choose.  WARNING - this is not a build for running on computer clusters.
 
