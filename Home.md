@@ -26,6 +26,12 @@ The instructions for installing Docker on Linux can be found [here](https://docs
 
 **For Mac and Windows using Docker-toolbox** Although the Docker-toolbox is meant to include Virtualbox, I would highly recommend installing the newest version [here](https://www.virtualbox.org/) as it will give you access to the VirtualBox GUI (accessible through the Applications folder on mac) that is by far the easiest way for setting the base memory of the virtual machine that you run BEAGLE on.
 
+### Launching Docker
+
+The simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
+
+Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
+
 ### Accessing the BEAGLE-Docker image
 
 We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the commands:
