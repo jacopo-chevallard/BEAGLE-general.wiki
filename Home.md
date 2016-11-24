@@ -86,7 +86,6 @@ Once the Docker terminal has finished setting up the connection with Docker, you
 
 We will be using Docker-HUB to distribute the BEAGLE image via a public repository. You can download the image with the commands:
 ```
-docker login
 docker pull beagletool/beagle:vsn_number**
 
 ** please check latest version number to use (see below)
