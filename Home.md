@@ -16,7 +16,7 @@ If you're not sure what Docker is/does then I would refer you to the [website](h
 
 For Linux BEAGLE will run as if it were running natively, with no loss of speed.  However, on Mac or Windows you will be running BEAGLE via a virtual machine with some loss of speed.
 
-### Installing Docker
+## Installing Docker
 
 For Mac, versions 10.10.3 and above, install the Docker platform (in beta) from [here](https://www.docker.com/products/docker#/mac).
 
@@ -28,9 +28,9 @@ The instructions for installing Docker on Linux can be found [here](https://docs
 
 **For Mac and Windows using Docker-toolbox** Although the Docker-toolbox is meant to include Virtualbox, I would highly recommend installing the newest version [here](https://www.virtualbox.org/) as it will give you access to the VirtualBox GUI (accessible through the Applications folder on mac) that is by far the easiest way for setting the base memory of the virtual machine that you run BEAGLE on.
 
-### Setting Docker (Mac and Windows only)
+## Setting Docker (Mac and Windows only)
 
-## Increasing the memory of your Virtual machine
+### Increasing the memory of your Virtual machine
 
 * Using Docker platform
 
@@ -53,7 +53,7 @@ Choose 'system' and increase the base memory to as high as is highlighted in gre
 
 NOTE: if BEAGLE crashes with a SEGFAULT error, the first thing to check is if the base memory of the virtual machine is high enough.
 
-## Giving Docker access to the files required for running BEAGLE (Mac and Windows running Docker-Toolbox only)
+### Giving Docker access to the files required for running BEAGLE (Mac and Windows running Docker-Toolbox only)
 
 You will be supplied with the files you need for running BEAGLE (stellar/dust/IGM templates, example parameter files etc.).  These will be kept on your host machine and the directory needs to be mounted when running BEAGLE.  The results will also be written to this folder. 
 
@@ -76,13 +76,13 @@ After sharing your /Users directory with the virtual machine you can start the m
 docker-machine start default
 ```
 
-### Launching Docker
+## Launching Docker
 
 The simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
 
 Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
 
-### Downloading the BEAGLE-Docker image
+## Downloading the BEAGLE-Docker image
 
 We will be using Docker-HUB to distribute the BEAGLE image via a public repository. You can download the image with the commands:
 ```
@@ -93,10 +93,7 @@ docker pull beagletool/beagle:vsn_number**
 ```
 0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on this [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
 
-### Running BEAGLE
-
-
-### Downloading files required by Beagle
+## Downloading files required by Beagle
 
 - clone this repository, by running 
 ```
@@ -110,7 +107,7 @@ This command will create the ``BEAGLE-general`` folder in your current folder.
 
 - create the binary file containing the photometric filter throughput curves. For this, follow the instructions [here](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES) to create the ``FILTERBIN.RES`` binary file.
 
-### Running Beagle using Docker
+## Running Beagle
 
 Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
 
