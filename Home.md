@@ -2,7 +2,9 @@ Here are your instructions for:
 
 * [Installing Docker](#installing-docker)
 
-* [Accessing the BEAGLE-Docker image](#accessing-the-beagle-docker-image)
+* [Launching Docker](#launching-docker)
+
+* [Downloading the BEAGLE-Docker image](#downloading-the-beagle-docker-image)
 
 * [Running BEAGLE](#running-beagle)
 
@@ -32,9 +34,9 @@ The simplest way to launch Docker is through the "Docker Terminal" that (on a Ma
 
 Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
 
-### Accessing the BEAGLE-Docker image
+### Downloading the BEAGLE-Docker image
 
-We will be using Docker-HUB to distribute the BEAGLE image via a private repository.  Once you have been given access to this repository you can download the image with the commands:
+We will be using Docker-HUB to distribute the BEAGLE image via a public repository. You can download the image with the commands:
 ```
 docker login
 docker pull beagletool/beagle:vsn_number**
@@ -93,11 +95,21 @@ After sharing your /Users directory with the virtual machine you can start the m
 docker-machine start default
 ```
 
-**Setting BEAGLE environment variables**
+### Downloading files required by Beagle
 
-You will require a file listing the environment variables (env.list) that need to be set to run BEAGLE, you can download it from this repository.  No changes to paths necessary.
+- clone this repository, by running 
+```
+git clone https://github.com/jacopo-chevallard/BEAGLE-general.git
+```
+This command will create the ``BEAGLE-general`` folder in your current folder.
 
-**Running BEAGLE using Docker**
+- set the Beagle environment variables, by using the ``env.list`` provided in the cloned repository, i.e. in ``BEAGLE-general/env.list``. No changes to paths are necessary.
+
+- download the template SSPs (ask to the Beagle team for the link to the SSPs download), and put them into ``BEAGLE-general/templates``
+
+- create the binary file containing the photometric filter throughput curves. For this, follow the instructions [here](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES) to create the ``FILTERBIN.RES`` binary file.
+
+### Running Beagle using Docker
 
 Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
 
