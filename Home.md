@@ -2,11 +2,13 @@ Here are your instructions for:
 
 * [Installing Docker](#installing-docker)
 
-* [Setting Docker](#setting-docker)
+* [Setting Docker](##setting-docker-mac-and-windows-only)
 
 * [Launching Docker](#launching-docker)
 
 * [Downloading the BEAGLE-Docker image](#downloading-the-beagle-docker-image)
+
+* [Downloading files required by BEAGLE](#downloading-files-required-by-beagl)(
 
 * [Running BEAGLE](#running-beagle)
 
