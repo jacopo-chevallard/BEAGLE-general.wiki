@@ -2,7 +2,7 @@ Here are your instructions for:
 
 * [Installing Docker](#installing-docker)
 
-* [Setting Docker](##setting-docker-mac-and-windows-only)
+* [Setting Docker](#setting-docker-mac-and-windows-only)
 
 * [Launching Docker](#launching-docker)
 
