@@ -28,36 +28,17 @@ The instructions for installing Docker on Linux can be found [here](https://docs
 
 **For Mac and Windows using Docker-toolbox** Although the Docker-toolbox is meant to include Virtualbox, I would highly recommend installing the newest version [here](https://www.virtualbox.org/) as it will give you access to the VirtualBox GUI (accessible through the Applications folder on mac) that is by far the easiest way for setting the base memory of the virtual machine that you run BEAGLE on.
 
-### Launching Docker
+### Setting Docker (Mac and Windows only)
 
-The simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
+## Increasing the memory of your Virtual machine
 
-Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
-
-### Downloading the BEAGLE-Docker image
-
-We will be using Docker-HUB to distribute the BEAGLE image via a public repository. You can download the image with the commands:
-```
-docker login
-docker pull beagletool/beagle:vsn_number**
-
-** please check latest version number to use (see below)
-```
-0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on this [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
-
-### Running BEAGLE
-
-For the first two steps are for Mac and Windows only and are concerned with setting up the virtual machine that will run BEAGLE.  
-
-**Increasing the memory of your Virtual machine (Mac and Windows only)**
-
-*Using Docker platform*
+* Using Docker platform
 
 Click on whale icon in the top status bar.  Choose preferences and increase the memory on the bottom slider to a minimum of 6Gb.
 
 Click 'Apply & Restart'
 
-*Using Docker-Toolbox*
+* Using Docker-Toolbox
 
 Perform these two steps before starting up a Docker terminal, or if you've just checked your installation by running the hello_world image, then power off the docker machine now using
 ```
@@ -72,7 +53,7 @@ Choose 'system' and increase the base memory to as high as is highlighted in gre
 
 NOTE: if BEAGLE crashes with a SEGFAULT error, the first thing to check is if the base memory of the virtual machine is high enough.
 
-**Giving Docker access to the files required for running BEAGLE (Mac and Windows running Docker-Toolbox only)**
+## Giving Docker access to the files required for running BEAGLE (Mac and Windows running Docker-Toolbox only)
 
 You will be supplied with the files you need for running BEAGLE (stellar/dust/IGM templates, example parameter files etc.).  These will be kept on your host machine and the directory needs to be mounted when running BEAGLE.  The results will also be written to this folder. 
 
@@ -94,6 +75,26 @@ After sharing your /Users directory with the virtual machine you can start the m
 ```
 docker-machine start default
 ```
+
+### Launching Docker
+
+The simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
+
+Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
+
+### Downloading the BEAGLE-Docker image
+
+We will be using Docker-HUB to distribute the BEAGLE image via a public repository. You can download the image with the commands:
+```
+docker login
+docker pull beagletool/beagle:vsn_number**
+
+** please check latest version number to use (see below)
+```
+0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on this [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
+
+### Running BEAGLE
+
 
 ### Downloading files required by Beagle
 
