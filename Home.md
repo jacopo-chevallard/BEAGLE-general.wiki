@@ -2,6 +2,8 @@ Here are your instructions for:
 
 * [Installing Docker](#installing-docker)
 
+* [Setting Docker](#setting-docker)
+
 * [Launching Docker](#launching-docker)
 
 * [Downloading the BEAGLE-Docker image](#downloading-the-beagle-docker-image)
