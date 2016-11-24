@@ -35,7 +35,7 @@ docker pull beagletool/beagle:vsn_number**
 
 ** please check latest version number to use (see below)
 ```
-0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on this [Cloud Docker page](https://cloud.docker.com/app/beagletool/repository/docker/beagletool/beagle/tags)
+0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on this [Cloud Docker page](https://hub.docker.com/r/beagletool/beagle/tags/)
 
 ### Running BEAGLE
 
