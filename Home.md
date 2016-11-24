@@ -80,11 +80,13 @@ After sharing your /Users directory with the virtual machine you can start the m
 docker-machine start default
 ```
 
-## Launching Docker
+## Launching Docker (if using Docker toolbox)
 
-The simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
+If you setup the Docker toolbox, the simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
 
 Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
+
+Users who installed the Docker platform should be able to run the commands below from any terminal.
 
 ## Downloading the BEAGLE-Docker image
 
