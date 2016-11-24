@@ -16,7 +16,7 @@ For Linux BEAGLE will run as if it were running natively, with no loss of speed.
 
 ### Installing Docker
 
-For Mac, versions 10.10 and above, install the Docker platform (in beta) from [here](https://www.docker.com/products/docker#/mac).
+For Mac, versions 10.10.3 and above, install the Docker platform (in beta) from [here](https://www.docker.com/products/docker#/mac).
 
 For minimum Windows requirements please check [here](https://www.docker.com/products/docker#/windows)
 
