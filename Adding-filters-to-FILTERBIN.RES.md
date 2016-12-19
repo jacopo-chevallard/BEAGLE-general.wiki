@@ -8,6 +8,8 @@ Essentially, one adds the filter profiles to the end of the ``filterfrm.res`` fi
 ```
 and the transmission profile following this in two columns - the wavelength in Å in the first column and response function in second column.
 
+**IMPORTANT NOTE: you must add filter profiles at the of the ``filterfrm.res`` file provided in this repository, and NOT create a new ``filterfrm.res`` file** (the reason is that ``beagle`` expects to find certain filters at given locations in the file). 
+
 For the Docker distribution of BEAGLE, one must compile the ``add_filters`` program (found in ``filters/src`` in this repo) to add new filters using the following command:
 
 ```
