@@ -4,11 +4,11 @@ Here are your instructions for:
 
 * [Setting Docker](#setting-docker-mac-and-windows-only)
 
-* [Launching Docker](#launching-docker)
+* [Launching Docker (if using Docker toolbox)](#launching-docker-if-using-docker-toolbox)
 
 * [Downloading the BEAGLE-Docker image](#downloading-the-beagle-docker-image)
 
-* [Downloading files required by BEAGLE](#downloading-files-required-by-beagl)(
+* [Downloading files required by BEAGLE](#downloading-files-required-by-beagle)
 
 * [Running BEAGLE](#running-beagle)
 
