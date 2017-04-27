@@ -24,7 +24,7 @@ ifort -fixed -extend-source -o add_filters trapz1.f add_filters.f
 
 You should then copy the executable in ``filters``, at which point you can run the ``build_filterbin`` script to aconvert the ``filterfrm.res`` ASCII file containing the filter transmission functions to the binary ``FILTERBIN.RES`` file. This will also create a new ``filterbin.log`` file from which you can easily red the correspondence between filter name and index.
 
-###Important notes
+### Important notes
 
 * The (plain ASCII) ``filterfrm.res`` file can contain the definition of up to 500 different filters throughputs (from commit [bfb6d41](https://github.com/jacopo-chevallard/BEAGLE-general/commit/bfb6d41aa30bcba1fc5ef210bddc1726daa976e3) on, it requires Beagle version > 0.5.6), and the file can contain, at maximum, 200K lines.
 
