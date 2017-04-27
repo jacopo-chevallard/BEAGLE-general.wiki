@@ -1,4 +1,4 @@
-###How to add new filters
+### How to add new filters
 
 The procedure for adding filters for use in BEAGLE is similar to that employed in the galaxev code (see documentation [here](http://www.bruzual.org/bc03/doc/bc03.pdf), Section 3.4).
 
