@@ -38,13 +38,13 @@ The instructions for installing Docker on Linux can be found [here](https://docs
 
 ### Increasing the memory of your Virtual machine
 
-* Using Docker platform
+**Using Docker platform**
 
 Click on whale icon in the top status bar.  Choose preferences and increase the memory on the bottom slider to a minimum of 6Gb.
 
 Click 'Apply & Restart'
 
-* Using Docker-Toolbox
+**Using Docker-Toolbox**
 
 Perform these two steps before starting up a Docker terminal, or if you've just checked your installation by running the hello_world image, then power off the docker machine now using
 ```
