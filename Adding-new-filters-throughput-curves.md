@@ -8,7 +8,7 @@ The new API is less error-prone, since we dropped the usage of indices to associ
   ```
   which will create a new ``test.fits`` file that can be read by Beagle.
 
-* to convert an EAZY filter file into the new FITS format required by Beagle you can use the Python script [EAZY_filters_to_FITS.py](https://github.com/jacopo-chevallard/BEAGLE-general/blob/33150d6771303bc8dbe777589b12e8851a590501/filters/EAZY_filters_to_FITS.py). You can test the usage using as input the [EAZY_FILTERS.RES](https://github.com/jacopo-chevallard/BEAGLE-general/blob/33150d6771303bc8dbe777589b12e8851a590501/filters/EAZY_FILTERS.RES) file (which has been dowloaded from Gabe Brammer/EAZY [GitHub repo](https://github.com/gbrammer/eazy-photoz/tree/master/filters), SHA 25ef59740d78599457401c21e3e0fde77c864878)   
+* to convert an EAZY filter file into the new FITS format required by Beagle you can use the Python script [EAZY_filters_to_FITS.py](https://github.com/jacopo-chevallard/BEAGLE-general/blob/33150d6771303bc8dbe777589b12e8851a590501/filters/EAZY_filters_to_FITS.py). You can test the usage using as input the [EAZY_FILTERS.RES](https://github.com/jacopo-chevallard/BEAGLE-general/blob/33150d6771303bc8dbe777589b12e8851a590501/filters/EAZY_FILTERS.RES) file (which has been dowloaded from [Gabe Brammer/EAZY repo](https://github.com/gbrammer/eazy-photoz/tree/master/filters), SHA 25ef59740d78599457401c21e3e0fde77c864878)   
   ```
   ./EAZY_filters_to_FITS.py -i EAZY_FILTERS.RES -o test.fits
   ```
