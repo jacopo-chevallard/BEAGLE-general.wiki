@@ -114,7 +114,7 @@ This command will create the ``BEAGLE-general`` folder in your current folder.
 
 - download the template SSPs (ask to the Beagle team for the link to the SSPs download), and put them into ``BEAGLE-general/templates``
 
-- If using Beagle versions <= 0.14.x you need to create the binary file containing the photometric filter throughput curves. For this, follow the instructions [here](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES-(Beagle---0.14.x)#how-to-add-new-filters) to create the ``FILTERBIN.RES`` binary file.
+- If using Beagle versions <= 0.14.x you need to create the binary file containing the photometric filter throughput curves. For this, follow the instructions [here](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES-(Beagle-version-less-than-0.14.x)) to create the ``FILTERBIN.RES`` binary file.
 
 ## Running Beagle
 
