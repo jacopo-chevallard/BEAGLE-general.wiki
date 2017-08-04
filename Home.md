@@ -118,7 +118,9 @@ This command will create the ``BEAGLE-general`` folder in your current folder.
 
 ## Running Beagle
 
-Once this is all set up and you have downloaded the image, set up your template files etc., you can run BEAGLE using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
+**Before trying to run Beagle, please check our [checklist](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Checklist).**
+
+After the checklist, you can run BEAGLE using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
 
 ```
 docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list beagletool/beagle:vsn_number** --parameter-file /BEAGLE_virtual_workdir/params/<my parameter file> <beagle mode>
