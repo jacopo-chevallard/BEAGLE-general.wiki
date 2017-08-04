@@ -4,7 +4,7 @@
 
 - Is the spectral resolution of your data higher than the model resolution? If yes, you should **downgrade** the resolution of your data to the model resolution below (e.g. COS spectra)! The table below refers to the new CB16 models, for older models (e.g. BC03) refer to the relevant papers.
 
-| Wl range | FWHM |
+| Wl range (ang) | FWHM (ang) |
 | :----------: | :-------: |
 | 5.6 - 911 | 2.0|
 | 911 - 3540.5 | 1.0|
