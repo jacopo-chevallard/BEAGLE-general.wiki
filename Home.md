@@ -10,6 +10,8 @@ Here are your instructions for:
 
 * [Downloading files required by BEAGLE](#downloading-files-required-by-beagle)
 
+* [Checklist](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Checklist)
+
 * [Running BEAGLE](#running-beagle)
 
 * [Adding new filters throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-new-filters-throughput-curves)
