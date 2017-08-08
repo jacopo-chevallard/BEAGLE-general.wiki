@@ -30,6 +30,8 @@ For Linux BEAGLE will run as if it were running natively, with no loss of speed.
 
 ## Installing Docker
 
+There are instructions from here on for two different versions of Docker.  Docker platform and Docker toolbox.  Please be careful when reading these instructions as to which version you are installing!  Docker platform is the recommended version to download, it's much simpler to use and has a more streamlined workflow.
+
 For Mac, versions 10.10.3 and above, install the Docker platform (in beta) from [here](https://www.docker.com/products/docker#/mac).
 
 For minimum Windows requirements please check [here](https://www.docker.com/products/docker#/windows)
@@ -88,13 +90,17 @@ After sharing your /Users directory with the virtual machine you can start the m
 docker-machine start default
 ```
 
-## Launching Docker (if using Docker toolbox)
+## Launching Docker
+
+**Using Docker platform**
+
+Start up Docker - all following commands can then be launched from any terminal.
+
+**Using Docker toolbox**
 
 If you setup the Docker toolbox, the simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
 
 Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
-
-Users who installed the Docker platform should be able to run the commands below from any terminal.
 
 ## Downloading the BEAGLE-Docker image
 
