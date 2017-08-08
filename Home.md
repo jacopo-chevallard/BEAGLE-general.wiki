@@ -18,6 +18,8 @@ Here are your instructions for:
 
 * [Adding new filter throughput curves (for Beagle versions <= 0.15.x)](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES-(Beagle-version-up-to-0.15.x))
 
+* [Examples you can find in this repository to run yourself](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/The-examples-in-this-repository)
+
 **You can access the BEAGLE manual from this [Overleaf link](https://www.overleaf.com/read/wkhmzbcwmkqz)**
 
 **Take a look at the shell and Python scripts in ``BEAGLE-general/scripts``**, you can use them to convert ASCII catalogues into FITS catalogues, create a new FITS catalogue from a subsample of objects of an existing catalogue, transferring Beagle results files among machines through rsync, etc...
