@@ -1,4 +1,4 @@
-Starting from Beagle version 0.15.x we implemented new classes to deal with the I/O of photometric catalogue and of filters throughput curves, as well as for the convolution of template SEDs with filter curves.
+Starting from Beagle version 0.16.x we implemented new classes to deal with the I/O of photometric catalogue and of filters throughput curves, as well as for the convolution of template SEDs with filter curves.
 
 The new API is less error-prone, since we dropped the usage of indices to associate photometric filters to the corresponding curves. Below we report some examples to create a filter throughput file with the new FITS format required by Beagle, and to add new filters to an existing FITS file. All the scripts and example files are available from the [BEAGLE-general/filters](https://github.com/jacopo-chevallard/BEAGLE-general/tree/master/filters) folder.
 
