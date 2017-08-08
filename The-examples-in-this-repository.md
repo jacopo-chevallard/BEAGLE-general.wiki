@@ -1,0 +1,9 @@
+This repository contains the files needed to run BEAGLE in a few different configurations so that you can test it out and use the parameter files as templates for your own fitting needs.
+
+If you look in the params/ directory you'll find the following parameter files that you can run with BEAGLE.  Here we give a short description of what each example does:
+
+* **BEAGLE_Docker_test_1.param** - <beagle_mode> = --mock - _This is a stripped down version of the BEAGLE parameter file that you can use for checking your installation.  This file produces artificial photometry using an analytic star formation history._
+* **BEAGLE_mock_catalogue_from_file.param** - <beagle_mode> = --mock - _With BEAGLE you can make a mock catalogue defining some or all of the parameters from an input fits file table, defined using the MOCK INPUT PARAMETERS keyword, and setting the parameter type as type:from_file.  Peruse this parameter file and associated data and output to see how this works._
+* **fit_photometry_example.param**  - <beagle_mode> = --fit - _an example of running photometric fits with BEAGLE.  Note that the line REBIN TEMPLATES = 10 is uncommented in this example.  Rebinning the templates makes the fitting run faster but this can't be done if you want to fit to spectra, or if you want full resolution spectra in the BEAGLE output file._ 
+* **fit_spectrum_example.param**  - <beagle_mode> = --fit - _an example of running fits to spectra with BEAGLE.  Please note that we supply an MCMC parameter file specifically for an example (MCMC_spectra_example.param).  This parameter file has been set up so that the example runs relatively quickly, but we would not recommend this particular sampler file for producing your high-quality scientific results - MCMC_example.param will be fine for that._
+* **spectro_photometric_fit_example.param**  - <beagle_mode> = --fit - _an example of running a spectro-photometric fit with BEAGLE._
