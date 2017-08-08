@@ -14,9 +14,9 @@ Here are your instructions for:
 
 * [Running BEAGLE](#running-beagle)
 
-* [Adding new filters throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-new-filters-throughput-curves)
+* [Adding new filter throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-new-filters-throughput-curves)
 
-* [Adding new filters throughput curves (for Beagle versions <= 0.15.x)](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES-(Beagle-version-up-to-0.15.x))
+* [Adding new filter throughput curves (for Beagle versions <= 0.15.x)](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES-(Beagle-version-up-to-0.15.x))
 
 **You can access the BEAGLE manual from this [Overleaf link](https://www.overleaf.com/read/wkhmzbcwmkqz)**
 
