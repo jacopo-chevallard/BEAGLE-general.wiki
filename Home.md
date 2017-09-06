@@ -14,7 +14,7 @@ Here are your instructions for:
 
 * [Running BEAGLE](#running-beagle)
 
-* [Running BEAGLE](#running-beagle)
+* [Post-processing BEAGLE results](#post-processing-beagle-results)
 
 * [Adding new filter throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-new-filters-throughput-curves)
 
