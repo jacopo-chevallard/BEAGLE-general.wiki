@@ -14,6 +14,8 @@ Here are your instructions for:
 
 * [Running BEAGLE](#running-beagle)
 
+* [Running BEAGLE](#running-beagle)
+
 * [Adding new filter throughput curves](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-new-filters-throughput-curves)
 
 * [Adding new filter throughput curves (for Beagle versions <= 0.15.x)](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Adding-filters-to-FILTERBIN.RES-(Beagle-version-up-to-0.15.x))
@@ -147,3 +149,7 @@ where:
 * ``beagletool/beagle`` is the name of the BEAGLE docker image
 
 ** NOTE: When running on linux ** one needs to run Docker with sudo.
+
+## Post-processing Beagle results
+
+To post-process Beagle results, e.g. make plots, create "summary catalogues", and much more, please refer to the [PyP-BEAGLE](https://github.com/jacopo-chevallard/PyP-BEAGLE) repository!
