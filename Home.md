@@ -1,3 +1,5 @@
+The simplest way to run Beagle is to use its Dockerised version. Below you will find the instructions on how to install and setup Docker, and run Beagle through Docker. If you are interested in compiling Beagle on a computer cluster (for better performances and analyses of large data-sets), please get in touch with us! 
+
 Here are your instructions for:
 
 * [Installing Docker](#installing-docker)
