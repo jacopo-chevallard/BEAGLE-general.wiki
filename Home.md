@@ -134,10 +134,10 @@ This command will create the ``BEAGLE-general`` folder in your current folder.
 
 **Before trying to run Beagle, please check our [checklist](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Checklist).**
 
-After the checklist, you can run BEAGLE using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
+After the checklist, you can run BEAGLE **from a bash shell** using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
 
 ```
-docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list beagletool/beagle:vsn_number** --parameter-file /BEAGLE_virtual_workdir/params/<my parameter file> <beagle mode>
+docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list --user $(id -u):$(id -g)beagletool/beagle:vsn_number** --parameter-file /BEAGLE_virtual_workdir/params/<my parameter file> <beagle mode>
 
 ** for the version number see the comment above in section "Accessing the BEAGLE-Docker image"
 ```
@@ -147,6 +147,8 @@ where:
 * ``<beagle_mode>`` is either ``--fit`` or ``--mock`` depending on the mode of use - refer to BEAGLE instructions. 
 
 * ``/BEAGLE_virtual_workdir/params/<my parameter file>`` is the path to the parameter file that Docker 'sees' (not the path on your host machine) and is set when mounting your BEAGLE_workdir to /BEAGLE_virtual_workdir with "-v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir".
+
+* ``--user $(id -u):$(id -g)`` guarantees that Docker is run using the same user/group in the current shell, thus avoiding the creation of folders and files owned by ``root`` and which are therefore not editable (see https://github.com/jacopo-chevallard/BEAGLE-general/issues/17) 
 
 * ``beagletool/beagle`` is the name of the BEAGLE docker image
 
