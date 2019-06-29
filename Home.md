@@ -114,7 +114,7 @@ docker pull beagletool/beagle:vsn_number**
 
 ** please check latest version number to use (see below)
 ```
-0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on this [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
+0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on the [Beagle ChangeLog page](https://beagle.netlify.com/) or the [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
 
 ## Downloading files required by Beagle
 
