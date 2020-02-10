@@ -4,7 +4,7 @@ The new API is less error-prone, since we dropped the usage of indices to associ
 
 * to convert a GALAXEV (Bruzual & Charlot) filter file into the new FITS format required by Beagle you can use the Python script [ASCII_filters_to_FITS.py](https://github.com/jacopo-chevallard/BEAGLE-general/blob/33150d6771303bc8dbe777589b12e8851a590501/filters/ASCII_filters_to_FITS.py). You can test the usage using as input the [photometric_filters_test.dat](https://github.com/jacopo-chevallard/BEAGLE-general/blob/33150d6771303bc8dbe777589b12e8851a590501/filters/photometric_filters_test.dat) file
   ```
-  ./ASCII_filters_to_FITS.py -i photometric_filters.dat test.fits
+  ./ASCII_filters_to_FITS.py -i photometric_filters.dat -o test.fits
   ```
   which will create a new ``test.fits`` file that can be read by Beagle.
 
