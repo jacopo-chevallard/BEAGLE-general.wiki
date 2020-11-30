@@ -24,6 +24,8 @@ Here are your instructions for:
 
 * [Examples you can find in this repository to run yourself](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/The-examples-in-this-repository)
 
+* [[Trying to run in an HPC environment? You can also run BEAGLE without root access and without Docker (using Singularity)|Running BEAGLE without root access (e.g. in an HPC environment)]]
+
 **You can access the BEAGLE manual from this [Overleaf link](https://www.overleaf.com/read/wkhmzbcwmkqz)**
 
 **Take a look at the shell and Python scripts in ``BEAGLE-general/scripts``**, you can use them to convert ASCII catalogues into FITS catalogues, create a new FITS catalogue from a subsample of objects of an existing catalogue, transferring Beagle results files among machines through rsync, etc...
