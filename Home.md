@@ -38,75 +38,23 @@ For Linux BEAGLE will run as if it were running natively, with no loss of speed.
 
 There are instructions from here on for two different versions of Docker.  Docker platform and Docker toolbox.  Please be careful when reading these instructions as to which version you are installing!  Docker platform is the recommended version to download, it's much simpler to use and has a more streamlined workflow.
 
-For Mac, versions 10.10.3 and above, install the Docker platform (in beta) from [here](https://www.docker.com/products/docker#/mac).
-
-For minimum Windows requirements please check [here](https://www.docker.com/products/docker#/windows)
-
-Otherwise install Docker toolbox [here](https://www.docker.com/products/docker-toolbox)
-
-The instructions for installing Docker on Linux can be found [here](https://docs.docker.com/linux/).
-
-**For Mac and Windows using Docker-toolbox** Although the Docker-toolbox is meant to include Virtualbox, I would highly recommend installing the newest version [here](https://www.virtualbox.org/) as it will give you access to the VirtualBox GUI (accessible through the Applications folder on mac) that is by far the easiest way for setting the base memory of the virtual machine that you run BEAGLE on.
+For Mac/Windows/Linux install [Docker Desktop](https://www.docker.com/products/docker-desktop).
 
 ## Setting Docker (Mac and Windows only)
 
 ### Increasing the memory of your Virtual machine
 
-**Using Docker platform**
-
-Click on whale icon in the top status bar.  Choose preferences and increase the memory on the bottom slider to a minimum of 6Gb.
+Click on whale icon in the top status bar.  Choose Preferences --> Resources and increase the memory on the bottom slider to a minimum of 6Gb.
 
 Click 'Apply & Restart'
 
-**Using Docker-Toolbox**
-
-Perform these two steps before starting up a Docker terminal, or if you've just checked your installation by running the hello_world image, then power off the docker machine now using
-```
-docker-machine stop default
-```
-
-The default machine will be set up with quite a small amount of memory and this will have to be increased to be able to run BEAGLE. You can do this while the machine is powered off from the Virtualbox GUI.
-
-Click on the machine 'default' to highlighted it and choose 'settings' from the top menu.
-
-Choose 'system' and increase the base memory to as high as is highlighted in green.
-
 NOTE: if BEAGLE crashes with a SEGFAULT error, the first thing to check is if the base memory of the virtual machine is high enough.
-
-### Giving Docker access to the files required for running BEAGLE (Mac and Windows running Docker-Toolbox only)
-
-You will be supplied with the files you need for running BEAGLE (stellar/dust/IGM templates, example parameter files etc.).  These will be kept on your host machine and the directory needs to be mounted when running BEAGLE.  The results will also be written to this folder. 
-
-For Mac or Windows this means that you need to share folders (I would suggest the /Users/ folder for Mac) with the virtual machine, using this command:
-
-```
-VBoxManage sharedfolder add default -name home -hostpath /Users
-```
-
-'default' is the name of the virtual machine that is made by Docker when setting it up from the instructions on the website and needs to be changed if you rename this machine or make new virtual machines.
-
-To run this command, the docker machine 'default' must be powered off before hand.  The easiest way is via the Virtualbox GUI, but can also be done with the command:
-
-```
-docker-machine stop default
-```
-After sharing your /Users directory with the virtual machine you can start the machine up again with: 
-
-```
-docker-machine start default
-```
 
 ## Launching Docker
 
 **Using Docker platform**
 
-Start up Docker - all following commands can then be launched from any terminal.
-
-**Using Docker toolbox**
-
-If you setup the Docker toolbox, the simplest way to launch Docker is through the "Docker Terminal" that (on a Mac OS) you can find in Applications --> Docker ---> Docker Quickstart Terminal.
-
-Once the Docker terminal has finished setting up the connection with Docker, you can move to the step below.
+Launch Docker, a whale icon will appear on the status bar. By clicking on the icon you can see the Docker status, you should wait until you see ``Docker Desktop is running``. All following commands can then be launched from any terminal.
 
 ## Downloading the BEAGLE-Docker image
 
@@ -116,7 +64,7 @@ docker pull beagletool/beagle:vsn_number**
 
 ** please check latest version number to use (see below)
 ```
-0.7.2 is current version at time of writing this (14/10/16) - please check for later versions on the [Beagle ChangeLog page](https://beagle.netlify.com/) or the [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
+0.26.0 is current version at time of writing this (22/03/2021) - please check for later versions on the [Beagle ChangeLog page](https://beagle.netlify.com/) or the [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
 
 ## Downloading files required by Beagle
 
@@ -126,7 +74,7 @@ git clone https://github.com/jacopo-chevallard/BEAGLE-general.git
 ```
 This command will create the ``BEAGLE-general`` folder in your current folder.
 
-- set the Beagle environment variables, by using the ``env.list`` provided in the cloned repository, i.e. in ``BEAGLE-general/env.list``. No changes to paths are necessary.
+- set the Beagle environment variables, by using the ``Docker_env.list`` provided in the cloned repository, i.e. in ``BEAGLE-general/Docker_env.list``. No changes to paths are necessary.
 
 - download the template SSPs (ask to the Beagle team for the link to the SSPs download), and put them into ``BEAGLE-general/templates``
 
@@ -136,7 +84,7 @@ This command will create the ``BEAGLE-general`` folder in your current folder.
 
 **Before trying to run Beagle, please check our [checklist](https://github.com/jacopo-chevallard/BEAGLE-general/wiki/Checklist).**
 
-After the checklist, you can run BEAGLE **from a bash shell** using the following command. If you are using Docker-toolbox this command must be issued from a Docker terminal, otherwise it can be issued from any terminal (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
+After the checklist, you can run BEAGLE **from a bash shell** using the following command (remember to set ``<beagle mode>`` to either ``--fit`` or ``--mock`` (see the manual) and the file names and paths to your own values):
 
 ```
 docker run --rm -it -v /Path/to/your/BEAGLE_workdir:/BEAGLE_virtual_workdir --env-file env.list --user $(id -u):$(id -g) beagletool/beagle:vsn_number** --parameter-file /BEAGLE_virtual_workdir/params/<my parameter file> <beagle mode>
