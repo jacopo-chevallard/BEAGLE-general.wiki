@@ -44,7 +44,7 @@ For Mac/Windows/Linux install [Docker Desktop](https://www.docker.com/products/d
 
 ### Increasing the memory of your Virtual machine
 
-Click on whale icon in the top status bar.  Choose Preferences --> Resources and increase the memory on the bottom slider to a minimum of 6Gb.
+Click on whale icon in the top status bar.  Choose Preferences --> Resources and increase the memory on the bottom slider to a minimum of 8Gb (but 16 Gb is safer).
 
 Click 'Apply & Restart'
 
