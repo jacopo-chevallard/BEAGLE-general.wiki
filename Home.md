@@ -62,6 +62,8 @@ We will be using Docker-HUB to distribute the BEAGLE image via a public reposito
 ```
 docker pull beagletool/beagle:vsn_number**
 
+(e.g. docker pull beagletool/beagle:0.27.3)
+
 ** please check latest version number to use (see below)
 ```
 0.26.0 is current version at time of writing this (22/03/2021) - please check for later versions on the [Beagle ChangeLog page](https://beagle.netlify.com/) or the [Docker Hub page](https://hub.docker.com/r/beagletool/beagle/tags/)
